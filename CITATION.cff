@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated article (see 'references') and this repository."
+type: software
+title: "Spatial declustering and sampling-scale sensitivity analysis of bedding measurements (Monte Alegre Anticline, Amazonas Basin)"
+abstract: >-
+  Python notebook (PyShp, NumPy, SciPy) that diagnoses spatial clustering and autocorrelation of bedding
+  measurements, applies spatial declustering (one point per square cell and minimum-distance thinning),
+  and tests the sensitivity of the dip-direction results to the sampling scale. Supplementary Material 4
+  of the associated article.
+authors:
+  - family-names: Pinto
+    given-names: "E. F. da S."
+  - family-names: Oliveira
+    given-names: Rick Souza
+    name-particle: de
+  - family-names: Corrêa
+    given-names: "L. F. A."
+  - family-names: Neto
+    given-names: "A. C. de S."
+  - family-names: Felix
+    given-names: "W. Q."
+  - family-names: Oliveira
+    given-names: "G. C. C. A."
+  - family-names: Braga
+    given-names: "A. A. de J."
+repository-code: "https://github.com/Troodon84/spatial-declustering-and-sampling-scale-sensitivity-analysis-"
+license: MIT
+keywords:
+  - spatial declustering
+  - Moran's I
+  - Clark-Evans index
+  - circular statistics
+  - bedding
+  - Amazonas Basin
+references:
+  - type: unpublished
+    authors:
+      - family-names: Pinto
+        given-names: "E. F. da S."
+      - family-names: Oliveira
+        given-names: Rick Souza
+        name-particle: de
+      - family-names: Corrêa
+        given-names: "L. F. A."
+      - family-names: Neto
+        given-names: "A. C. de S."
+      - family-names: Felix
+        given-names: "W. Q."
+      - family-names: Oliveira
+        given-names: "G. C. C. A."
+      - family-names: Braga
+        given-names: "A. A. de J."
+    title: "Challenging the Brazilian intracratonic paradigm: evidence of Cenozoic contractional tectonics in the Amazonas Basin, northern Brazil"
+    year: 2027
